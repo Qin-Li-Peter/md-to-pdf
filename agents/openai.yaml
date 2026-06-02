@@ -1,0 +1,4 @@
+interface:
+  display_name: "MD to PDF"
+  short_description: "Convert Markdown files to black-and-white PDFs"
+  default_prompt: "Use $md-to-pdf to convert this Markdown file into a clean PDF."
